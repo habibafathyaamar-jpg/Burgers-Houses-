@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Burger House</title>
+<head>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<b>🍔 Burger House</b>
+<div>
+<a href="#home">Home</a>
+<a href="#menu">Menu</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</div>
+<button>Order Now</button>
+</header>
+
+<div class="hero" id="home">
+<h1>Taste The Best<br><span>Burger</span></h1>
+<p>Fresh ingredients. Great taste.</p>
+
+<!-- Slider -->
+<img id="slide" src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600">
+<br>
+<button onclick="prev()">⬅ Previous</button>
+<button onclick="next()">Next ➡</button>
+<br><br>
+<button>Order Now</button>
+</div>
+
+<h2 id="menu">Our Menu</h2>
+<div class="menu" id="list"></div>
+
+<div class="offer">
+<h2>Special Offers!</h2>
+<p>Burger + Fries + Drink</p>
+<img src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?w=500">
+</div>
+
+<div class="about" id="about">
+<img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=600">
+<div>
+<h2>About Us</h2>
+<p>Burger House serves delicious burgers<br>made from fresh ingredients.</p>
+<p>🥬 Fresh &nbsp; 👨‍🍳 Chefs &nbsp; 😋 Great Taste</p>
+</div>
+</div>
+
+<h2>Our Gallery</h2>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400">
+<img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=400">
+<img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=400">
+</div>
+<div class="contact" id="contact">
+<h2>Contact Us</h2>
+<form id="myForm" onsubmit="return check(event)">
+<input id="name" placeholder="Your Name">
+<br>
+<input id="email" placeholder="Your Email">
+<br>
+<input id="message" placeholder="Your Message">
+<br>
+<button type="submit">Send Message</button>
+</form>
+<p id="result"></p>
+</div>
+
+<footer>
+<b>Burger House</b> | Good Food . Good Mood ❤️
+</footer>
+<script src="input.js"></script>
+</body>
+</html>
